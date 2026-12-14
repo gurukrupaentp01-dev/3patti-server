@@ -1,0 +1,9 @@
+{
+  "name": "three-patti-7-server",
+  "version": "1.0.0",
+  "description": "Online table server for 3 Patti 7 (play chips only)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "ws": "^8.18.0" }
+}
